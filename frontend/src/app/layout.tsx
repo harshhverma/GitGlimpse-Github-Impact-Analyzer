@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
-const siteTitle = "GitGlimpse — GitHub ATS & Developer Proof Analyzer";
+const siteTitle = "GitGlimpse - GitHub ATS & Developer Proof Analyzer";
 const siteDescription =
   "Evaluate real hands-on GitHub engineering work instead of resume keywords. Compute a transparent 0–100 GitHub Proof Score across consistency, project depth, stack breadth, and community impact.";
 
