@@ -36,7 +36,7 @@ export function SearchHeader({
                 Git<span className="text-cyan-400">Glimpse</span>
               </h1>
               <p className="text-xs text-slate-400">
-                GitHub ATS &amp; Developer Proof Analyzer
+                GitHub Score &amp; Developer Proof Analyzer
               </p>
             </div>
           </div>
